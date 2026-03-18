@@ -1,0 +1,11 @@
+python-telegram-bot==22.6
+requests
+pillow
+instagrapi
+feedparser
+edge-tts
+elevenlabs
+beautifulsoup4
+playwright
+moviepy==1.0.3
+gtts
