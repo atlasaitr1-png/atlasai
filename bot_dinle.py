@@ -1,4 +1,8 @@
 import asyncio
+import sys
+sys.path.insert(0, "/app")
+from font_indir import fontlari_indir
+fontlari_indir()
 import json
 import os
 from telegram import InlineKeyboardButton, InlineKeyboardMarkup, Update
